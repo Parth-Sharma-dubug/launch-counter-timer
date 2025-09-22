@@ -1,0 +1,122 @@
+#root {
+  text-align: center;
+  --Grayishblue: hsl(237, 18%, 59%);
+  --Softred: hsl(345, 95%, 68%,0.6);
+
+  --White: hsl(0, 0%, 100%);
+  --Darkdesaturatedblue: hsl(235, 22%, 32%);
+  --Verydarkblue: hsl(235, 16%, 14%);
+  --Verydarkblue: hsl(234, 17%, 12%);
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.container{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, rgba(52,54,80,1) 0%,rgba(30,31,41,1) 35%,  rgba(25,26,36,1) 100%);
+  background-image: url(../src/assets/bg-stars.svg);
+}
+
+.body{
+  height: 70vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.body h3{
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  word-spacing: 8px;
+}
+
+.timer{
+  display: flex;
+  flex-direction: row;
+}
+
+.body>.timer>div{
+    height: 20vh;
+    width: 10vw;
+}
+  
+.body>.timer p{
+  color: rgb(106, 112, 181) ;
+  letter-spacing: 2px;
+
+}
+
+.body .heading{
+  color: var(--Softred);
+  font-size: 70px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  background:linear-gradient(to bottom,hsl(236, 21%, 26%)50%,hsl(235, 22%, 32%) 50%);
+  padding: 3px;
+  margin: 3px;
+  
+}
+
+.footer{
+  height: 30vh;
+  width: 100vw;
+  background-image: url(../src/assets/pattern-hills.svg);
+  background-repeat: repeat-x;
+  background-position: center;
+  display: flex;
+  flex-direction: row;
+}
+
+.footer img{
+  height: 30px;
+  margin: 10px;
+  position: relative;
+  left: 45%;
+  bottom: -45%;
+}
+
+
+
+
+
